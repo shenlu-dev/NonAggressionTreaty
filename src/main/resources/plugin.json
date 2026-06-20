@@ -1,0 +1,9 @@
+{
+  "name": "NonAggressionTreaty",
+  "internalName": "NonAggressionTreaty",
+  "author": "shenlu",
+  "main": "com.example.treaty.TreatyPlugin",
+  "description": "NPA treaty plugin - use .t command",
+  "version": "1.0.0",
+  "supportedVersions": "< 9999.0"
+}
